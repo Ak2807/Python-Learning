@@ -1,0 +1,13 @@
+# PyCharm settings
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+*.pyc
+
+# Secrets
+.env
